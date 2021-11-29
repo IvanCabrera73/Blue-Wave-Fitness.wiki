@@ -8,9 +8,11 @@
 4. Safety - The safety of our consumers will be our top priority such as the ability to detect or even predict potential seizures.
 Our consumers' privacy will always be confidential and we will give notice of consent on whether certain information will be transparent or kept hidden. This power will be in the hands of the users.
 
+5. Right to their privacy:
+
 ## Board
 We would nominate our first nominee Jeff Bezos. Jeff Bezos is an entrepreneur and investor that owns Amazon. We believe that we can come up with a way to integrate Alexa into our wearable tech.
 
-We also nominate Gary Oliver, who has a degree in Bio-Psychology with a minor in Philosophy, works at a community clinic, and helps run a local outreach program.
+We also nominate Gary Oliver, who has a degree in Bio-Psychology with a minor in Philosophy. He works at a community clinic, and helps run a local outreach program.
 
 We would like to nominate Simeon Panda as our final nominee. Simeon is a 30-year-old influencer with over 3 million followers on Instagram. He's a great inspiration and also has his brand that can help us collaborate to get our idea across.
