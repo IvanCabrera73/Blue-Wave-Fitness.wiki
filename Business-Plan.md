@@ -20,17 +20,19 @@ Leading a healthy lifestyle is never easy, to begin with, our mission is to prov
 - Sports Expos where we give players watches and have a chance to be our ambassadors.
 
 ## Teams
-Huan Le is a student at California State University, East Bay. For the past two years of studying there, he has developed multiple software programs dealing with client and server systems. Huan is passionate about computer science because he feels that technology is one of the fastest developing industries today, and we need better technology to keep up with the community's demands. Huan has been recognized by many professors for his ability to perform well in a group setting with his social and technical skills. Huan currently lives in Milpitas, California, and in his spare time, Huan enjoys playing tennis, learning, and creating new software on the side.
+- Huan Le is a student at California State University, East Bay. For the past two years of studying there, he has developed multiple software programs dealing with client and server systems. Huan is passionate about computer science because he feels that technology is one of the fastest developing industries today, and we need better technology to keep up with the community's demands. Huan has been recognized by many professors for his ability to perform well in a group setting with his social and technical skills. Huan currently lives in Milpitas, California, and in his spare time, Huan enjoys playing tennis, learning, and creating new software on the side.
 ![](https://cdn.discordapp.com/attachments/908447995366891591/914710387495141396/IMG_1249.jpg)
 
-Michael Romero is a student currently enrolled at CSU East Bay. He is in his 2nd year pursuing his BS in computer science. Michael developed a strong sense of determination and optimism for his work. He pursues many interests in the field of technology. He has an interest in video games, enjoys learning new computer tech, and trying new things such as practicing guitars. Michael also shows an interest in music as a hobby.
+- Michael Romero is a student currently enrolled at CSU East Bay. He is in his 2nd year pursuing his BS in computer science. Michael developed a strong sense of determination and optimism for his work. He pursues many interests in the field of technology. He has an interest in video games, enjoys learning new computer tech, and trying new things such as practicing guitars. Michael also shows an interest in music as a hobby.
+
+![](https://cdn.discordapp.com/attachments/204771293470523392/914714492997349416/Capture_2021-11-28-19-08-09.png)
 
 Dylan is a student at CSUEB and in his last year at the school. He is pursuing a degree in computer science. Dylan is ex-military and served in the USAF. He has many interests including coding, hiking, and reading books. He also trades equities on the stock market for a living.
 
-Ivan Cabrera is a current student at California State University, East Bay. He's currently in his 2nd year at East Bay pursuing his B.S in computer science. He currently has a certificate from Cisco Netacad for Cybersecurity Essentials. Ivan is recognized by many for his positive and friendly attitude towards everyone. He currently lives in Hayward, California with his family. He enjoys working on small projects like coding and practices photoshop as a hobby.
+- Ivan Cabrera is a current student at California State University, East Bay. He's currently in his 2nd year at East Bay pursuing his B.S in computer science. He currently has a certificate from Cisco Netacad for Cybersecurity Essentials. Ivan is recognized by many for his positive and friendly attitude towards everyone. He currently lives in Hayward, California with his family. He enjoys working on small projects like coding and practices photoshop as a hobby.
 ![](https://cdn.discordapp.com/attachments/204771293470523392/914711490043478057/IMG_20210313_201217_817.jpg)
 
-Karthikeyan Vijayaraj is a 2nd-year transfer student at CSU East Bay. He has a background in Biology and Healthcare and is pursuing a BS in computer science. He has experience in various positions of leadership and marketing. He has a good eye for design and inspiration comes easy to him.
+- Karthikeyan Vijayaraj is a 2nd-year transfer student at CSU East Bay. He has a background in Biology and Healthcare and is pursuing a BS in computer science. He has experience in various positions of leadership and marketing. He has a good eye for design and inspiration comes easy to him.
 ![](https://cdn.discordapp.com/attachments/914226052115599422/914709999895343114/E7E40976-EEC5-463A-A07B-9D9477C54F9E_1_105_c.jpeg)
 ## Strategy
 Milestones:
