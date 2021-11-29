@@ -1,4 +1,4 @@
-### Welcome to the Blue Wave Fitness wiki!
+## Welcome to the Blue Wave Fitness wiki!
 
 
 ### Project Authors
