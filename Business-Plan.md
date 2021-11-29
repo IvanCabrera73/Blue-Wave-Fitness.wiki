@@ -4,7 +4,7 @@ Blue Wave Fitness
 ## Long-Term Vision Statement
 Our goals are to provide easy access to monitoring your workouts, tracking your food portions, and improving your lifestyle.
 
-In this generation where technology is rapidly evolving, people these days want an easy way to help monitor their active lifestyle to the next level that works best for them. Personally, I noticed that whenever I go to the gym it makes it really hard for me to monitor my workouts without having to memorize what else I need to do or having a feature to track my heart rate like a pedometer to motivate me in my workouts. These features mentioned in the latter helped improve my daily healthy lifestyle whilst maintaining my food portion sizes.
+In this generation where technology is rapidly evolving, people these days want an easy way to help monitor their active lifestyle to the next level that works best for them. I noticed that whenever I go to the gym it makes it hard for me to monitor my workouts without having to memorize what else I need to do or having a feature to track my heart rate like a pedometer to motivate me in my workouts. These features mentioned in the latter helped improve my daily healthy lifestyle whilst maintaining my food portion sizes.
 
 Leading a healthy lifestyle is never easy, to begin with, our mission is to provide an easy opportunity to have a more active lifestyle for your better future. We at Blue Wave Fitness give you a fittable experience that can help achieve your fitness goals and lead you towards a healthy lifestyle whichever fits you or your loved ones.
 
@@ -27,7 +27,7 @@ Leading a healthy lifestyle is never easy, to begin with, our mission is to prov
 
 ![](https://cdn.discordapp.com/attachments/204771293470523392/914714492997349416/Capture_2021-11-28-19-08-09.png)
 
-Dylan is a student at CSUEB and in his last year at the school. He is pursuing a degree in computer science. Dylan is ex-military and served in the USAF. He has many interests including coding, hiking, and reading books. He also trades equities on the stock market for a living.
+- Dylan is a student at CSUEB and in his last year at the school. He is pursuing a degree in computer science. Dylan is ex-military and served in the USAF. He has many interests including coding, hiking, and reading books. He also trades equities on the stock market for a living.
 
 - Ivan Cabrera is a current student at California State University, East Bay. He's currently in his 2nd year at East Bay pursuing his B.S in computer science. He currently has a certificate from Cisco Netacad for Cybersecurity Essentials. Ivan is recognized by many for his positive and friendly attitude towards everyone. He currently lives in Hayward, California with his family. He enjoys working on small projects like coding and practices photoshop as a hobby.
 ![](https://cdn.discordapp.com/attachments/204771293470523392/914711490043478057/IMG_20210313_201217_817.jpg)
@@ -38,8 +38,18 @@ Dylan is a student at CSUEB and in his last year at the school. He is pursuing a
 Milestones:
 - Start a first marketing campaign
 - increase social media engagement
+- market/give away merchandise, such as shirts, and other accessories to increase public awareness
+- set up an engaging distribution platform
 
+Metrics:
+- pre-orders
+- social media engagement
+- daily device usage
 
+Differentiate from the competition:
+- dynamic/automatic exercise logging
+- crowdsourced activities and exercises
+- streamlined/minimalistic social interaction
 
 ## Slogan
 Forever fit, forever strong!
